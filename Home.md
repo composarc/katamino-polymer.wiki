@@ -1,5 +1,7 @@
 [Welcome to the composarckattamino-polymer wiki!](https://github.com/composarc/katamino-polymer/wiki/Home/)
 
+https://composarc.github.io/katamino-polymer/
+
 
 https://katamino-polymer.firebaseapp.com/katamino
 
