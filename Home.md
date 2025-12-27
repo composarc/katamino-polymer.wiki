@@ -1,1 +1,3 @@
-Welcome to the katamino-polymer wiki!
+[Welcome to the composarckattamino-polymer wiki!](https://github.com/composarc/katamino-polymer/wiki/Home/)
+
+
